@@ -155,3 +155,14 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# Salesforce session files and secrets - never commit
+auth/
+.env
+.sfdx/
+.sf/
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
