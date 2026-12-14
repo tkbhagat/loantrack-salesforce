@@ -1,7 +1,5 @@
 # As-Is Process: How loans are handled today
 
-Today Griha Home Finance has no CRM. Loans are handled with Excel, email, WhatsApp, phone calls and paper files.
-
 | # | Step | Who | How it's done today | What goes wrong |
 |---|---|---|---|---|
 | 1 | Enquiry | Sales Officer | Website form emails a shared inbox; walk-ins and calls written in each officer's own Excel sheet | Enquiries missed or duplicated; no single list |
@@ -21,13 +19,3 @@ Today Griha Home Finance has no CRM. Loans are handled with Excel, email, WhatsA
 | P3 | Eligibility (EMI, LTV, FOIR) calculated by hand | Errors; loans that break RBI LTV limits could be approved (regulatory risk) |
 | P4 | Approvals happen over email with no audit trail | Can't prove who approved what; large loans may skip Branch Manager approval |
 | P5 | Managers have no live view of the pipeline | Delays found late; no data on time to sanction or rejection reasons |
-
-## How LoanTrack will fix each pain point
-
-| Pain point | Salesforce feature |
-|---|---|
-| P1 | Leads, branch queues, web-to-lead, duplicate rule |
-| P2 | Flow that creates the 6 documents, reminder task, stage gate |
-| P3 | Formula fields (EMI, LTV, FOIR) and validation rules |
-| P4 | Approval process with history |
-| P5 | Reports and a branch dashboard |
