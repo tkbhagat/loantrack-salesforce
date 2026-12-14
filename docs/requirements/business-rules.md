@@ -108,7 +108,12 @@ Application enters Documents Pending on Mon 4 Jan. If any mandatory document is 
 
 
 ## EMI check
-#	Loan	Rate	Tenure	Excel	Expected EMI	 Excel result	Online calculator
-1	₹40,00,000	8.5%	20 years	=PMT(8.5%/12, 240, -4000000)	₹34,713		
-2	₹25,00,000	9.0%	15 years	=PMT(9%/12, 180, -2500000)	₹25,357		
-3	₹60,00,000	8.75%	30 years	=PMT(8.75%/12, 360, -6000000)	₹47,202	
+
+EMI = P × r × (1+r)^n ÷ ((1+r)^n − 1), where r = annual rate ÷ 12 ÷ 100 and n = tenure in months.
+Fill in the last two columns with your own Excel and online-calculator results.
+
+| # | Loan | Rate | Tenure | Excel formula | Expected EMI | Excel result | Online calculator |
+|---|---|---|---|---|---|---|---|
+| 1 | ₹40,00,000 | 8.5% | 20 years | `=PMT(8.5%/12, 240, -4000000)` | ₹34,713 |  |  |
+| 2 | ₹25,00,000 | 9.0% | 15 years | `=PMT(9%/12, 180, -2500000)` | ₹25,357 |  |  |
+| 3 | ₹60,00,000 | 8.75% | 30 years | `=PMT(8.75%/12, 360, -6000000)` | ₹47,202 |  |  |

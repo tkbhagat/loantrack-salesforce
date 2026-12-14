@@ -28,6 +28,8 @@ Most EMI this applicant can have in total: 50% × ₹1,00,000 = ₹50,000, so th
 | Q8 | R3 Credit | Is a credit score outside 300–900 (e.g. 50 or 1000) accepted? | Rejected as invalid | Extra negative tests |
 | Q9 | R5 Stage gate | Does a document with status Rejected block Credit Check? | Yes: it is "not Verified" | Expected result of US-10 AC3 |
 | Q10 | R4 FOIR | FOIR is checked only "when moving to Credit Check". What if income is edited later? | Out of scope for Phase 1; noted as a risk | Possible defect after credit check |
+| Q11 | Stages | No rule guards Sanctioned → Legal and technical check (found while drawing the stage diagram, Day 5) | Allowed once the sanction letter is issued; no system check in Phase 1 | Test that the move works; log as a risk |
+| Q12 | R10 Access | No Bengaluru Branch Manager user, but the role exists (Day 6 security matrix) | Role created; user added only if a licence is free | Same gap as Q7; access for that role can't be tested by login |
 
 ## Risk ranking
 

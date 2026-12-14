@@ -13,6 +13,7 @@ Fields marked **Calc** are read-only and calculated by Salesforce.
 | Property | Property__c | Looked up from Loan Application | Exists on its own; can be reused, e.g. after a rejection |
 | Loan Document | Loan_Document__c | Master-Detail → Loan Application | Belongs to one application; needed for the Pending Docs roll-up |
 | Disbursement | Disbursement__c | Master-Detail → Loan Application | Belongs to one application; needed for the Total Disbursed roll-up |
+| Opportunity (standard) | — | **Not used** | Lead conversion creates Account + Contact only; Loan Application is the deal record |
 
 ---
 
